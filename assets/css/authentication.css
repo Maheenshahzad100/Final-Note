@@ -1,0 +1,183 @@
+  * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+     
+        }
+:root{
+--text-dark:#000;
+--text-light: #7aa7a6;
+--body-background:#ffff;
+--body-foreground:#008080;
+--shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+--dark-border:rgba(0,0,0,0.2);
+   --soft-red: #c22a13;  
+      --hover:#266b6a;
+      --logo-font:"Cormorant Garamond", serif;
+      --body-font: "Work Sans", sans-serif; 
+      --heading-font: 'Playfair Display', serif;
+
+}
+h1,h2,h3,h4,h5,h6{
+   font-family: var(--heading-font);
+}
+p,span,button,a,textarea,select,option{
+   font-family: var(--body-font);
+}
+/* authentication starts here */
+
+
+.signup{
+       min-height: 100vh;
+    height: auto;
+  padding-top: 7rem;
+display: flex;
+flex-direction: column;
+align-items: center;
+width: 100%;
+}
+.signup .wrapper{
+     box-shadow: var(--shadow);
+   width: 450px;
+   max-width: 90%;
+   display: flex;
+      flex-direction: column;
+
+margin: 2rem 0rem 5rem 0rem;
+padding-bottom: 3rem;
+border-radius: 10px;
+
+}
+.signup .wrapper .heading{
+     display: flex;
+ flex-direction: column;
+align-items: center;
+ flex-wrap: wrap;
+gap: 15px;
+width: 100%;
+padding-bottom: 2rem;
+}
+.signup .wrapper .heading h4{
+    padding-top: 2rem;
+   font-size: 2rem;
+        font-weight: 500;
+        text-align: center;
+}
+.signup .wrapper .heading p{
+    color: var(--text-light);
+    padding: 0rem 1rem;
+}
+.signup .wrapper .form{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+.signup .wrapper .form form{
+
+    display: flex;
+    flex-direction: column;
+gap: 20px;
+    width: 80%;
+}
+.signup .wrapper .form form .label{
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    gap: 8px;
+}
+.signup .wrapper .form form .label label{
+    font-size: 1.1rem;
+}
+.signup .wrapper .form form .label input{
+     height: 45px;
+      border-radius: 10px;
+      border: 1px solid var(--dark-border);
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+}
+.signup .wrapper .form form .label input:hover{
+      border-color: var(--body-foreground);
+
+}
+.signup .wrapper .form form .label input:focus{
+      outline: none;
+      border-width: 2px;
+
+}
+.signup .wrapper .form form .button-link{
+    display: flex;
+        width: 100%;
+flex-direction: column;
+align-items: center;
+gap: 20px;
+}
+.signup .wrapper .form form .button-link > a{
+
+    width: 100%;
+}
+.signup .wrapper .form form .button-link a button{
+       cursor: pointer;
+      border: none;
+      border-radius: 10px;
+      border: 2px solid var(--body-foreground);
+      background-color: var(--body-foreground);
+      height: 45px;
+      width: 100%;
+      color: var(--body-background);
+      font-size: 0.9rem;
+
+}
+
+.signup .wrapper .form form .button-link a.google-link{
+
+text-decoration: none;
+    width: 100%;
+    height: 45px;
+
+}
+.signup .wrapper .form form .button-link a.google-link {
+ display: flex;
+    align-self: center;
+    justify-content: center;   
+ gap: 10px;
+ background-color: var(--body-background);
+ color: var(--text-dark);
+ border: 1px solid rgba(0,0,0,0.2);
+ border-radius: 10px;
+
+}
+.signup .wrapper .form form .button-link a.google-link:hover{
+    background-color:  rgba(0, 0, 0, 0.034);
+    transition-duration: 0.5s;
+}
+.signup .wrapper .form form .button-link a.google-link  p{
+line-height: 2.5;
+       width: fit-content;
+}
+.signup .wrapper .form form .button-link a.google-link lord-icon{
+ 
+    margin-top: 0.2rem;
+}
+.signup .wrapper .form form .button-link button:hover{
+background-color: var(--hover);
+      transition-duration: 0.5s;
+  }
+   .signup .wrapper .form form .button-link  p{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    gap: 5px;
+    flex-wrap: wrap;
+   }
+  .signup .wrapper .form form .button-link  p  a{
+     color: var(--body-foreground);
+           text-decoration: none;
+
+  }
+    .signup .wrapper .form form .button-link  p  a:hover{
+        text-decoration: underline 1px solid var(--body-foreground);
+    }
+/* authentication ends here */

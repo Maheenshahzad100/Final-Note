@@ -1,0 +1,178 @@
+  * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+:root{
+--text-dark:#000;
+--text-light: #7aa7a6;
+--body-background:#ffff;
+--body-foreground:#008080;
+--shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+--dark-border:rgba(0,0,0,0.2);
+   --soft-red: #c22a13;  
+      --hover:#266b6a;
+      --logo-font:"Cormorant Garamond", serif;
+      --body-font: "Work Sans", sans-serif; 
+      --heading-font: 'Playfair Display', serif;
+
+}
+h1,h2,h3,h4,h5,h6{
+   font-family: var(--heading-font);
+   letter-spacing:1px;
+     
+}
+p,span,button,a,textarea{
+   font-family: var(--body-font);
+}
+/* Recipient Management section starts here */
+.recipient-management{
+
+    width: 100%;
+    min-height: 100vh;
+    height: auto;
+    padding-top: 7rem;
+    display: flex;
+ align-items: center;
+    flex-direction: column;
+gap: 40px;
+
+}
+.recipient-management .heading h1{
+        font-size: 2.5rem;
+    font-weight: 400;
+  text-align: center;
+  padding: 2rem 0rem;
+}
+
+.recipient-management .container{
+    width: 80%;
+        box-shadow: var(--shadow);
+gap: 10px;
+        display: flex;
+ align-items: center;
+    flex-direction: column;
+    padding-bottom: 2rem;
+    margin-bottom: 3rem;
+
+}
+.recipient-management .container .heading-btn{
+        padding: 2rem;
+    display: flex;
+    width: 95%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+.recipient-management .container .heading-btn h4{
+         font-size: 1.8rem;
+
+    font-weight: 400;
+}
+
+.recipient-management .container .heading-btn button{
+         height: 50px;
+    width: 200px;
+        cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    border: 2px solid var(--body-foreground);
+     background-color: var(--body-foreground);
+ 
+}
+.recipient-management .container .heading-btn button a{
+   color: var(--body-background);
+   font-size: 0.9rem;
+   text-decoration: none;
+}
+.recipient-management .container .heading-btn button:hover{
+    background-color: var(--hover);
+    transition-duration: 0.5s;
+}
+.recipient-management .container .recipient-box{
+
+   display: flex;
+   width:95%;
+   justify-content: space-between;
+   padding: 1rem 2rem;
+   align-items: center;
+   flex-wrap: wrap;
+   gap: 20px;
+}
+.recipient-management .container .recipient-box .recipient-info{
+    display: flex;
+flex-direction: column;
+gap: 10px;
+}
+
+.recipient-management .container .recipient-box .recipient-info h5{
+    font-size: 1.1rem;
+        font-weight: 500;
+     
+}
+.recipient-management .container .recipient-box .recipient-info p{
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+.recipient-management .container .recipient-box .buttons{
+display: flex;
+gap: 20px;
+}
+.recipient-management .container .recipient-box .buttons button{
+    cursor: pointer;
+font-size: 0.9rem;
+    border: none;
+    border-radius: 10px;
+
+
+}
+.recipient-management .container .recipient-box .buttons  .edit a{
+  color: var(--body-foreground);
+}
+.recipient-management .container .recipient-box .buttons  .edit{
+           height: 45px;
+    width: 80px;
+     background-color: var(--body-background);
+  
+        border: 2px solid var(--body-foreground);
+}
+.recipient-management .container .recipient-box .buttons button a {
+    text-decoration: none;
+}
+.recipient-management .container .recipient-box .buttons  .edit:hover{
+    background-color:rgba(0, 0, 0, 0.034);
+    transition-duration: 0.5s;
+}
+.recipient-management .container .recipient-box .buttons  .remove a{
+color: var(--body-background);
+}
+.recipient-management .container .recipient-box .buttons  .remove{
+          height: 45px;
+    width: 100px;
+     background-color: var(--soft-red);
+    
+     
+}
+
+
+
+
+
+
+/* Recipient Management section ends here */
+@media (max-width:650px) {
+    .recipient-management .container .heading-btn{
+    gap: 20px;
+       justify-content: center;
+    }
+    .recipient-management .container .recipient-box{
+          justify-content: center;
+    border: 1px solid rgba(0,0,0,0.1);
+    }
+    .recipient-management .container{
+
+gap: 50px;
+  
+
+}
+}

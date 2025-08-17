@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Note </title>
+    <link rel="stylesheet" href="assets/css/header.css">
+        <link rel="stylesheet" href="assets/css/triggersetup.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Coming+Soon&family=Dancing+Script:wght@400..700&family=Forum&family=Great+Vibes&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Coming+Soon&family=Dancing+Script:wght@400..700&family=Forum&family=Great+Vibes&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Coming+Soon&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Dancing+Script:wght@400..700&family=Forum&family=Great+Vibes&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<!-- header starts here -->
+<header>
+    <nav class="large-screen-nav">
+<div class="logo">
+    <h1><i class="fa-solid fa-feather-pointed"></i>Final Note</h1>
+</div>
+<div class="list">
+    <ul>
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="createvault.html"   >Create Vault</a></li>
+        <li><a href="recipients.html">Recipients</a></li>
+        <li><a href="triggersetup.html"  class="active">Trigger Setup</a></li>
+        <li><a href="settings.html">Settings</a></li>
+        <li><a href="signup.html">Logout</a></li>
+    </ul>
+</div>
+    </nav>
+
+
+
+    <nav class="small-screen-nav">
+<div class="font">
+    <h1><i class="fa-solid fa-feather-pointed"></i>Final Note</h1>
+
+</div>
+<div class="menu-bar">
+<i class="fa-solid fa-bars"></i>
+
+</div>
+<div class="menu">
+<div class="cross-icon">
+    <i class="fa-solid fa-xmark cross"></i>
+</div>
+    <ul>
+        <li><a href="index.html"  >Dashboard</a></li>
+        <li><a href="createvault.html"   >Create Vault</a></li>
+        <li><a href="recipients.html" >Recipients</a></li>
+        <li><a href="triggersetup.html"  class="active">Trigger Setup</a></li>
+        <li><a href="settings.html">Settings</a></li>
+        <li><a href="signup.html">Logout</a></li>
+    </ul>
+
+
+</div>
+    </nav>
+</header>
+
+<!-- header ends here -->
+
+<!-- trigger setup section starts here -->
+<section class="trigger-setup">
+    <div class="heading">
+        <h1>Trigger Person Setup</h1>
+    </div>
+    <div class="trigger-working">
+        <div class="heading">
+            <h5>How It Works?</h5>
+        </div>
+        <div class="wrapper">
+            <div class="function small arrow ">
+                <div class="content">
+                    <div class="circle"><i class="fa-solid fa-user"></i></div>
+ <div class="text">
+                       <h3>You Are Inactive</h3>
+                    <p>No login for 90 days</p>
+ </div>
+                </div>
+            </div>
+            <div class="function arrow">
+                 <div class="content">
+                    <div class="circle">
+
+<i class="fa-solid fa-envelope"></i></div>
+ <div class="text">
+                       <h3>Trigger Contacted</h3>
+                    <p>Your trusted person receives notification</p>
+ </div>
+                </div>
+            </div>
+            <div class="function arrow">
+                 <div class="content">
+                    <div class="circle"><i class="fa-solid fa-check"></i></div>
+ <div class="text">
+                       <h3>Request Verified</h3>
+                    <p>Trigger person confirms release</p>
+ </div>
+                </div>
+            </div>
+            <div class="function small ">
+                 <div class="content">
+                    <div class="circle">
+
+<i class="fa-solid fa-envelope-open-text"></i></div>
+ <div class="text">
+                       <h3>Vault Released</h3>
+                    <p>Messages sent to the trigger person</p>
+ </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="current-trigger-person">
+        <div class="heading">
+            <h2>Current Trigger Person</h2>
+        </div>
+        <div class="form">
+            <form action="">
+
+<div class="label">
+    <label for="TrustedPersonName">Trusted Person's Name</label>
+    <input type="text" id="TrustedPersonName" value="Naina Yousuf">
+</div>
+
+
+<div class="label">
+    <label for="EmailAddress">Email Address</label>
+    <input type="text" id="EmailAddress" value="NainaYousuf@gmail.com">
+</div>
+
+
+
+<div class="label">
+    <label for="InactivityPeriod">Inactivity Period</label>
+<select name="" id="InactivityPeriod">
+    <option value="30days">30 days</option>
+    <option value="60days">60 days</option>
+    <option value="90days" selected>90 days</option>
+    <option value="180days">180 days</option>
+    <option value="1year">1 Year</option>
+</select>
+</div>
+
+<div class="label">
+    <label for="InstructionsforTriggerPerson">Instructions for Trigger Person</label>
+<textarea name="" id="" >If you receive this message, it means I haven't logged into my Final Note account for 90 days. Please verify that something has happened to me before confirming the release of my vault contents.</textarea>
+</div>
+
+
+<div class="button">
+    <button type="submit" onclick="return alert('Trigger setup Updated Successfully!')">Update Trigger Setup</button>
+</div>
+
+          
+</form>
+        </div>
+    </div>
+
+
+    <div class="activity-status">
+        <div class="heading">
+            <h4>Activity Status</h4>
+        </div>
+        <div class="login-info">
+    
+            <div class="last-login-div">
+                <div class="last-login">
+                     <h6>   Last Login:</h6> <span>2 days ago</span>
+                </div>
+                <div class="days">    <p>Days until trigger: <span> 88 days</span></p></div>
+            </div>
+            <div class="batch">
+                <p class="active-batch"> Active</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- trigger setup section ends here -->
+
+
+
+<script src="assets/js/header.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Note </title>
+    <link rel="stylesheet" href="assets/css/header.css">
+        <link rel="stylesheet" href="assets/css/createvault.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Coming+Soon&family=Dancing+Script:wght@400..700&family=Forum&family=Great+Vibes&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Coming+Soon&family=Dancing+Script:wght@400..700&family=Forum&family=Great+Vibes&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Coming+Soon&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Dancing+Script:wght@400..700&family=Forum&family=Great+Vibes&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<!-- header starts here -->
+<header>
+    <nav class="large-screen-nav">
+<div class="logo">
+    <h1><i class="fa-solid fa-feather-pointed"></i>Final Note</h1>
+</div>
+<div class="list">
+    <ul>
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="createvault.html"  class="active" >Create Vault</a></li>
+        <li><a href="recipients.html">Recipients</a></li>
+        <li><a href="triggersetup.html">Trigger Setup</a></li>
+        <li><a href="settings.html">Settings</a></li>
+        <li><a href="signup.html">Logout</a></li>
+    </ul>
+</div>
+    </nav>
+
+
+
+    <nav class="small-screen-nav">
+<div class="font">
+    <h1><i class="fa-solid fa-feather-pointed"></i>Final Note</h1>
+
+</div>
+<div class="menu-bar">
+<i class="fa-solid fa-bars"></i>
+
+</div>
+<div class="menu">
+<div class="cross-icon">
+    <i class="fa-solid fa-xmark cross"></i>
+</div>
+    <ul>
+        <li><a href="index.html"  >Dashboard</a></li>
+        <li><a href="createvault.html"  class="active" >Create Vault</a></li>
+        <li><a href="recipients.html">Recipients</a></li>
+        <li><a href="triggersetup.html">Trigger Setup</a></li>
+        <li><a href="settings.html">Settings</a></li>
+        <li><a href="signup.html">Logout</a></li>
+    </ul>
+
+
+</div>
+    </nav>
+</header>
+
+<!-- header ends here -->
+<!-- create vault section starts here -->
+
+<section class="create-vault">
+    <div class="heading">
+        <h1>Create A Vault Item</h1>
+    </div>
+    <div class="new-legacy-item">
+
+        <div class="heading">
+            <h5>New Legacy Item</h5>
+        </div>
+        <div class="form">
+            <form action="">
+            <div class="label">    <label for="type">Item Type</label>
+                <select name="" id="type">
+                    <option value="personalletter">Personal Letter</option>
+                    <option value="secretfile">Secret File</option>
+                    <option value="password&codes">Password & Codes</option>
+                </select></div>
+<div class="label">
+                    <label for="title">Title</label>
+                <input type="text" id="title" placeholder="Give Your Item A Meaningful Title">
+
+</div>           
+   <div class="message">
+            <label>Your Message</label>
+
+            <div class="editing-tools">
+                <button type="button" class="bold"><b>B</b></button>
+                <button type="button" class="italic"><i>I</i></button>
+                <button  type="button" class="underline"><u>U</u></button>
+           <input type="color" name="" id="" class="color" title="Choose an underline color">
+            </div> 
+              <textarea name="" id="" maxlength="300" class="textarea-of-message"></textarea>
+              <p class="word-count">0/300</p> 
+                <div class="file-box">
+                    <input type="file">
+                    <div class="file-info">
+                        <i class="fa-solid fa-file"></i>
+          <p class="instruction">              Click to select file or drag and drop</p>
+                     <p class="supported">   Supported: PDF, DOC, JPG, PNG, ZIP</p>
+             
+                    </div>
+                </div>
+                <textarea name="" id="" class="code-textarea" placeholder="Enter Important Passwords,Codes or Access Information..."></textarea>
+   </div>
+  <div class="receipients">
+                 <label>Select Recipients</label>
+                <div class="checkbox" > <input type="checkbox" name="" id=""><p>Ahmad Ali (ahmad@gmail.com)</p></div>
+                               <div class="checkbox" > <input type="checkbox" name="" id=""><p>Ayesha furqan (ayesha@hotmail.com)</p></div>
+
+                <div class="checkbox" >  <input type="checkbox" name="" id=""><p>Noora nawaz (noora@gmail.com)</p></div>
+                <div class="manage-recepients">
+                    <a href="recipients.html">Manage Recipients </a>
+                </div>
+     </div>
+   <div class="btns">
+<button type="submit" class="save-vault">Save To Vault</button>
+<button type="button" class="cancel">Cancel</button>
+   </div>
+            </form>
+        </div>
+        
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- create vault section ends here -->
+<script src="assets/js/createvault.js"></script>
+
+<script src="assets/js/header.js"></script>
+
+</body>
+</html>
